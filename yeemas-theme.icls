@@ -12,10 +12,14 @@
   <option name="CONSOLE_FONT_SIZE" value="13" />
   <option name="CONSOLE_LIGATURES" value="true" />
   <colors>
+    <option name="ADDED_LINES_COLOR" value="2E6B45" />
     <option name="CARET_COLOR" value="F9EECF" />
     <option name="CARET_ROW_COLOR" value="2F3239" />
     <option name="CONSOLE_BACKGROUND_KEY" value="26292F" />
+    <option name="DELETED_LINES_COLOR" value="8B3A3E" />
     <option name="GUTTER_BACKGROUND" value="292C33" />
+    <option name="IGNORED_ADDED_LINES_BORDER_COLOR" value="2E6B45" />
+    <option name="IGNORED_DELETED_LINES_BORDER_COLOR" value="8B3A3E" />
     <option name="SELECTION_BACKGROUND" value="3D4047" />
     <option name="TEARLINE_COLOR" value="21242B" />
   </colors>
@@ -153,6 +157,18 @@
     <option name="DEFAULT_VALID_STRING_ESCAPE">
       <value>
         <option name="FOREGROUND" value="5cd5e4" />
+      </value>
+    </option>
+    <option name="DIFF_DELETED">
+      <value>
+        <option name="BACKGROUND" value="4A2228" />
+        <option name="ERROR_STRIPE_COLOR" value="C75B5B" />
+      </value>
+    </option>
+    <option name="DIFF_INSERTED">
+      <value>
+        <option name="BACKGROUND" value="1E4A32" />
+        <option name="ERROR_STRIPE_COLOR" value="3D9B63" />
       </value>
     </option>
     <option name="DUPLICATE_FROM_SERVER">
